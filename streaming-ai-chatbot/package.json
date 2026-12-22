@@ -16,9 +16,9 @@
     "openai"
   ],
   "dependencies": {
-    "motia": "0.2.2",
-    "openai": "^4.102.0",
-    "zod": "^3.25.20"
+    "motia": "1.0.4-rc.1",
+    "openai": "^7.80.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
